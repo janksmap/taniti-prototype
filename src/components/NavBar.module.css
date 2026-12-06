@@ -1,0 +1,21 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  text-align: center;
+  margin: 1rem auto;
+}
+
+.navLink {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  border-radius: 15px;
+  padding: 0.5rem;
+  width: 15%;
+}
+
+.navLink:hover {
+  background-color: black;
+  color: white;
+}
