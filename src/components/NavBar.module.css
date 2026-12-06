@@ -10,12 +10,29 @@
   text-decoration: none;
   color: black;
   border: 1px solid black;
-  border-radius: 15px;
+  border-radius: var(--border-radius);
   padding: 0.5rem;
   width: 15%;
 }
 
 .navLink:hover {
-  background-color: black;
-  color: white;
+  background-color: var(--color-highlight);
+  box-shadow: 5px 5px 10px -5px rgba(0, 0, 0, 0.58);
+}
+
+.navLink[aria-current="page"] {
+  background-color: var(--color-primary);
+  color: var(--color-highlight);
+  box-shadow: 5px 5px 10px -5px rgba(0, 0, 0, 0.58);
+}
+
+.small {
+  width: 60%;
+  margin: 2rem auto;
+}
+
+.small .navLink {
+  font-size: 0.8rem;
+  border-radius: var(--border-radius-small);
+  padding: 0.25rem;
 }

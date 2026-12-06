@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  width: 80%;
+  margin: auto;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  height: 80vh;
+  box-shadow: 5px 5px 10px -5px rgba(0, 0, 0, 0.58);
+  border: 1px solid black;
+}
+
+.image {
+  object-fit: cover;
+  flex: 2;
+  height: 100%;
+  min-width: 0;
+}
+
+.text {
+  /* border: 1px solid black; */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  align-items: center;
+  container-type: inline-size;
+}
+
+.text p {
+  font-size: clamp(1rem, 6cqi, 2rem);
+  max-width: 80%;
+}

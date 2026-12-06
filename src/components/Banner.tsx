@@ -21,10 +21,11 @@ const styles = {
     fontWeight: "bold",
     fontFamily: "Montserrat, sans-serif",
     border: "1px solid black",
-    borderRadius: "15px",
+    borderRadius: "var(--border-radius)",
     width: "80%",
     textAlign: "center",
     margin: "1rem auto",
     padding: "0.5rem",
+    boxShadow: "5px 5px 10px -5px rgba(0, 0, 0, 0.58)",
   },
 } satisfies Record<string, CSSProperties>;

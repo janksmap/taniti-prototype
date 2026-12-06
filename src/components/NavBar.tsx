@@ -1,9 +1,13 @@
 import { NavLink } from "react-router";
 import classes from "./NavBar.module.css";
 
-export function NavBar() {
+type Props = {
+  small?: boolean;
+};
+
+export function NavBar({ small = false }: Props) {
   return (
-    <nav className={classes.nav}>
+    <nav className={small ? `${classes.nav} ${classes.small}` : classes.nav}>
       <NavLink to="/" className={classes.navLink} end>
         Home
       </NavLink>
