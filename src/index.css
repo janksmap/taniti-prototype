@@ -7,6 +7,7 @@
   --color-background: #f4f6f8;
   --border-radius: 15px;
   --border-radius-small: 10px;
+  --shadow: 5px 5px 10px -5px rgba(0, 0, 0, 0.58);
 }
 
 * {

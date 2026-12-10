@@ -1,0 +1,23 @@
+.card {
+  min-width: 45%;
+  border: 1px solid black;
+  height: 15vh;
+  border-radius: var(--border-radius);
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  box-shadow: var(--shadow);
+  background-color: var(--color-highlight);
+}
+
+.card:hover {
+  cursor: pointer;
+  background-color: var(--color-primary);
+  color: var(--color-highlight);
+  transition: 0.1s ease-in-out;
+}
+
+.card p {
+  font-size: 1.5rem;
+  padding-left: 5%;
+}

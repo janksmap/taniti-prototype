@@ -1,0 +1,16 @@
+.container {
+  width: 80%;
+  margin: auto;
+  min-height: 80vh;
+}
+
+.container > h2 {
+  margin: 5vh 0 2vh;
+  font-size: 2rem;
+}
+
+.container > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2vw;
+}
