@@ -1,0 +1,16 @@
+.card {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: var(--border-radius);
+}
+
+.card > summary {
+  padding: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  user-select: none;
+}
+
+.card > p {
+  padding: 1rem;
+}
