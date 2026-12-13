@@ -1,0 +1,17 @@
+.container {
+  width: 80%;
+  margin: auto;
+  min-height: 80vh;
+}
+
+.container > h2 {
+  margin: 5vh 0 2vh;
+  font-size: 2rem;
+}
+
+.activitiesCardContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 300px);
+  gap: 2vw;
+  justify-content: space-between;
+}
