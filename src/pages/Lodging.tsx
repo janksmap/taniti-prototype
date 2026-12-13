@@ -1,13 +1,13 @@
 import bnb from "../assets/bnb.jpg";
 import hostel from "../assets/hostel.jpg";
 import hotel from "../assets/hotel.jpg";
-import { LodgingCard } from "../components/Lodging/LodgingCard";
+import { DetailsCard } from "../components/Lodging/DetailsCard";
 import classes from "./Lodging.module.css";
 
 export default function Lodging() {
   return (
     <div className={classes.cardFlex}>
-      <LodgingCard
+      <DetailsCard
         image={hostel}
         imageAlt="A hostel"
         title="Hostel Information"
@@ -15,9 +15,9 @@ export default function Lodging() {
           "✅ Inexpensive\n\n✅ Easy access to nearby activities\n\n✅ Government Regulated & Inspected"
         }
         url="https://mahana-lodge-tahiti.mydirectstay.com/"
-      ></LodgingCard>
+      />
 
-      <LodgingCard
+      <DetailsCard
         image={hotel}
         imageAlt="A hotel"
         title="Hotel Information"
@@ -25,9 +25,9 @@ export default function Lodging() {
           "✅ Hotel Shuttle\n\n✅ Family Owned\n\n✅ Four-star resort available\n\n✅ Government Regulated & Inspected"
         }
         url="https://www.hilton.com/en/hotels/ppthihh-hilton-hotel-tahiti/"
-      ></LodgingCard>
+      />
 
-      <LodgingCard
+      <DetailsCard
         image={bnb}
         imageAlt="A platter of food"
         title="Bed & Breakfast Information"
@@ -35,7 +35,7 @@ export default function Lodging() {
           "✅ Growing number of options across the island\n\n✅ Government Regulated & Inspected"
         }
         url="https://www.tahititourisme.com/preparing-you-trip/accommodations-in-the-islands-of-tahiti/tahitian-guesthouse/"
-      ></LodgingCard>
+      />
     </div>
   );
 }

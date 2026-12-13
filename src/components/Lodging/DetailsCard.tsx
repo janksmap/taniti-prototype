@@ -1,4 +1,4 @@
-import classes from "./LodgingCard.module.css";
+import classes from "./DetailsCard.module.css";
 
 type Props = {
   image: string;
@@ -8,7 +8,7 @@ type Props = {
   url: string;
 };
 
-export function LodgingCard({ image, imageAlt, title, description, url }: Props) {
+export function DetailsCard({ image, imageAlt, title, description, url }: Props) {
   return (
     <div className={classes.card}>
       <img src={image} alt={imageAlt} />
