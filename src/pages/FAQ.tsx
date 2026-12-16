@@ -18,7 +18,7 @@ export default function FAQ() {
         answer="The drinking age on Taniti is 18 and the drinking age is not strictly enforced."
       />
       <FAQCard
-        question="Does people in Taniti speak English?"
+        question="Do people in Taniti speak English?"
         answer="Many younger Tanitians speak fluent English. The hospital has many multilingual employees. Very little English is spoken in rural areas, especially by the older residents."
       />
       <FAQCard
