@@ -10,3 +10,11 @@
 .container h2 {
   text-align: center;
 }
+
+.imageCredits {
+  list-style: none;
+}
+
+.imageCredits a {
+  color: var(--color-primary);
+}
