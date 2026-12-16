@@ -4,6 +4,11 @@ import classes from "./Dining.module.css";
 export default function Dining() {
   return (
     <div className={classes.container}>
+      <p>
+        * Numbers in parenthesis such as "(2)" indicate how many restaurants serve that type of
+        cuisine.
+      </p>
+
       <h2>Restaurants</h2>
       <div>
         <Card text="Local Fish and Rice (5)" />
